@@ -1,3 +1,19 @@
+# snbr 0.2.2
+
+* New test file `tests/testthat/test-verifica-independente.R` (the suite now
+  has 47 tests) that checks the package against independent routes: the
+  log-likelihood against `sn::dsn()`; the analytic score and Hessian against
+  finite differences; the information as the `3n x (p+2)` weighted form;
+  the Cox-Snell bias against the brute-force sum and the weighted least
+  squares form; the penalized bias (`lambda > 0`) against the brute-force
+  sum; the median adjustment against a separate implementation; the
+  half-normal limits (infinite shape) against a constrained optimizer; and
+  the root and affine equivariance of the median-adjusted estimator.
+* Added `.Rbuildignore`, so that the pkgdown files, `docs/`, `data-raw/` and
+  the full GPL text are kept out of the built package; `R CMD check` now
+  ends with no NOTE.
+* No change to package code or to any numeric result.
+
 # snbr 0.2.1
 
 * Bug fix: `sn_bias()` assigned wrong/NA parameter names (e.g. `sigma`,
