@@ -1,0 +1,6 @@
+^LICENSE$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^data-raw$
+^\.Rbuildignore$
